@@ -1,0 +1,5 @@
+id = "standards-guard"
+name = "Quality & Security"
+version = "0.1.0"
+description = "Standards, design review against the Manifest, and security analysis."
+skills = ["cosmo-standards", "cosmo-design-review", "cosmo-security"]
