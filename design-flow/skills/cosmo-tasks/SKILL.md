@@ -35,6 +35,9 @@ same time never lose each other's work. Never write `.cosmo/tasks.json` yourself
      can verify; **Related** — requirement ids, diagram files and node ids, code paths, and the
      `SEC-n` / `GAP-n` / `DR-n` / `P-…` ids the task must honour (security controls listed in the
      touched diagram nodes' `data.security` belong in "Done when").
+   - A task that builds or changes user interface names, under **Related**, the screen files it
+     implements (`.cosmo/ui/<name>.html`) and says in "Done when" that the result matches them 1:1
+     (layout, spacing, colours, typography, copy, components, states, links between screens).
    - `requirements`: the ids it implements.
    - Tests: name them in "Done when" only for critical parts — business rules, data integrity,
      security and money paths, public APIs and contracts, complex algorithms — and a regression

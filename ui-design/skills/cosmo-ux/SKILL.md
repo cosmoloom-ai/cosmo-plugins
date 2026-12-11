@@ -32,7 +32,10 @@ UI design is optional in Cosmo's flow: design what the user asked for.
    screens per flow.
 4. **Write the HTML** for each screen: realistic copy in the workspace language (real names,
    prices, dates, error messages that say how to recover), accessible markup, one primary action
-   per screen, consistent spacing and hierarchy, real data density for tables.
+   per screen, consistent spacing and hierarchy, real data density for tables. Pick the device
+   from the product's platform (`web` for a site or web app, `mobile` for a phone app; see
+   `references/ux-screens.md`) and link the screens to each other (`<a href="<name>.html">`), so
+   Cosmo's full screen runs them as a clickable prototype.
 5. **Update `.cosmo/ui/screens.json`**: one entry per screen (`name`, `title`, `prompt`, `device`,
    `updated`), keeping the entries you did not touch.
 6. **Flow diagrams.** Create or update `ux/<journey>-<platform>.cosmo.json` for the same journeys:
@@ -46,6 +49,12 @@ UI design is optional in Cosmo's flow: design what the user asked for.
 Edit only that HTML (and its state variants), keep its name, set `updated` in screens.json, and
 keep the flow diagram consistent. Re-use the design system; if a shared value must change, say so
 — it changes every screen.
+
+## The screens are the spec
+
+Whoever implements the UI reproduces these screens 1:1 (`references/ux-screens.md`, "Implementing
+a screen"), so design what should be built: real components the stack can render, every state that
+matters, no decoration the product will not have.
 
 ## Quality checklist
 

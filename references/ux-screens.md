@@ -20,18 +20,28 @@ A JSON array; add or replace your entries and keep the others:
 ```
 
 - `name`: kebab-case ASCII, the HTML file's stem (`checkout` → `checkout.html`).
-- `device`: `desktop` (1280×800), `tablet` (834×1112) or `mobile` (390×844).
+- `device`: `web` (1440×900, a site or web app in a browser — Cosmo draws a browser frame around
+  it; responsive down to 375 px), `desktop` (1280×800, a desktop application's window), `tablet`
+  (834×1112) or `mobile` (390×844). Follow the product's platform (`.cosmo/manifest.json`
+  presets: `web` → `web`, `mobile` → `mobile`); a screen needed on several devices is one entry per
+  device (`checkout-web`, `checkout-mobile`).
 - `prompt`: one or two sentences about the screen's purpose; Cosmo uses it when revising.
 - `updated`: Unix seconds; set it to now when you change the HTML (it refreshes the thumbnail).
 
 ## Screen HTML
 
-- A complete document: `<!DOCTYPE html><html lang="…">…</html>`, self-contained.
+- A complete document: `<!DOCTYPE html><html lang="…">…</html>`, self-contained; `<title>` is the
+  screen's short name.
 - Tailwind from `https://cdn.tailwindcss.com` is allowed; no other external files. Icons and
   illustrations as inline SVG; images as `data:` URIs or CSS shapes.
 - Design for the device size; realistic content in the workspace's language (real labels,
   plausible names, numbers and dates), never lorem ipsum.
 - Small interactions (tabs, menus, a modal) in plain JavaScript inside the page; no frameworks.
+- A clickable prototype: everything clickable is a real `<a>` or `<button>` (or has
+  `role="button"`), and a link to another screen is `<a href="<name>.html">` (or
+  `data-screen="<name>"` on any clickable element; a form submits to one with
+  `action="<name>.html"`). Cosmo's full-screen view follows these links between screens and can
+  mark every clickable area.
 - Accessible: semantic elements (`header`, `nav`, `main`, `button`, `label` + `input`), WCAG 2.2 AA
   contrast, visible focus styles, 44×44 px touch targets on mobile, text alternatives for
   meaningful images.
@@ -40,6 +50,16 @@ A JSON array; add or replace your entries and keep the others:
   and keep it identical in every screen.
 - Show the important states where they matter (empty, loading, error) as extra screens named
   `<name>-empty`, `<name>-error`.
+
+## Implementing a screen
+
+The screens are the approved design. An agent that builds the UI opens the screen's HTML (read it,
+and open it in a browser to see it) and reproduces it 1:1 in the project's own stack: the same
+layout and structure, spacing and sizes, colours and design tokens (the Tailwind config at the top
+of the page), typography, icons, copy and labels, states and interactions, and the links between
+screens as the app's navigation. Do not restyle, simplify or "improve" it; when it cannot be
+followed (a requirement or the platform says otherwise), ask the user before deviating. Before
+finishing, compare the result with the screen side by side and fix every difference.
 
 ## From existing code (cosmo-analyze)
 
