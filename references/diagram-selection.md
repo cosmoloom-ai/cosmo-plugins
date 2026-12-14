@@ -39,7 +39,7 @@ R = required, O = optional (add when the trigger in section 3 applies or the use
 
 | diagram (kind) | web-app | microservices | mobile-app | desktop-app | api-service | library | cli-tool | data-pipeline | serverless | embedded-iot | fpga | ml-model | game |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| High-level architecture (`high-level`) | R | R | R | R | O | — | — | R | R | R | R | R | R |
+| High-level architecture (`high-level`) | R | R | R | R | O | — | — | R | R | O | — | R | R |
 | C4 context (`c4-context`) | R | R | R | R | R | O | O | O | R | O | O | O | O |
 | C4 container (`c4-container`) | R | R | R | O | R | — | — | R | R | — | — | R | — |
 | C4 component (`c4-component`) | O | O | O | O | R | — | — | — | — | — | — | O | — |
