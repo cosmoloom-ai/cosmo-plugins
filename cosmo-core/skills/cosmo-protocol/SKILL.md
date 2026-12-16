@@ -1,6 +1,6 @@
 ---
 name: cosmo-protocol
-description: How to work with the user and other agents in a Cosmo workspace through the cosmo command: ask, send, spawn, wait, done, memory. Use at the start of every task, before asking the user anything, when splitting work across agents, and to report. Only when Cosmo started you (COSMO_RUN_ID is set).
+description: "How to work with the user and other agents in a Cosmo workspace through the cosmo command: ask, send, spawn, wait, done, memory. Use at the start of every task, before asking the user anything, when splitting work across agents, and to report. Only when Cosmo started you (COSMO_RUN_ID is set)."
 ---
 
 # cosmo-protocol

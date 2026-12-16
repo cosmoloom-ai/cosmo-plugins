@@ -1,6 +1,6 @@
 ---
 name: cosmo-architecture
-description: Design a software architecture in a Cosmo workspace: classify the project, choose the diagrams it needs, draw them as Cosmo diagrams (high-level, C4, microservices, data flow, deployment) and write a short architecture description with decisions. Use when the user asks for system architecture, which diagrams a project needs, C4, service boundaries, technology choices or architecture decisions.
+description: "Design a software architecture in a Cosmo workspace: classify the project, choose the diagrams it needs, draw them as Cosmo diagrams (high-level, C4, microservices, data flow, deployment) and write a short architecture description with decisions. Use when the user asks for system architecture, which diagrams a project needs, C4, service boundaries, technology choices or architecture decisions."
 references: workspace, diagram-format, diagram-selection, principles, hardware-diagrams, model-architecture
 ---
 

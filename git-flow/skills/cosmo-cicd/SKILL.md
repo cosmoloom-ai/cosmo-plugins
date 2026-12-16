@@ -1,6 +1,6 @@
 ---
 name: cosmo-cicd
-description: Create or update the project's CI/CD pipeline for its forge (GitHub Actions, GitLab CI, Azure Pipelines) matched to its real languages: install, lint, test, build, audit, deploy per environment, plus docs/cicd.md and a deployment diagram. Use when the user asks for CI, CD, a pipeline or deployment environments.
+description: "Create or update the project's CI/CD pipeline for its forge (GitHub Actions, GitLab CI, Azure Pipelines) matched to its real languages: install, lint, test, build, audit, deploy per environment, plus docs/cicd.md and a deployment diagram. Use when the user asks for CI, CD, a pipeline or deployment environments."
 references: diagram-format
 ---
 

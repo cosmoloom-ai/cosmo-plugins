@@ -1,6 +1,6 @@
 ---
 name: cosmo-analyze
-description: Reverse-engineer an existing code base into Cosmo's design flow without changing the source: by default the intent and the requirements the code implements; on request diagrams of the as-is system and recreations of its screens. Use when a folder with existing code is opened or the user asks to analyse, document or map a project.
+description: "Reverse-engineer an existing code base into Cosmo's design flow without changing the source: by default the intent and the requirements the code implements; on request diagrams of the as-is system and recreations of its screens. Use when a folder with existing code is opened or the user asks to analyse, document or map a project."
 references: workspace, diagram-format, diagram-selection, ux-screens, hardware-diagrams, model-architecture
 ---
 

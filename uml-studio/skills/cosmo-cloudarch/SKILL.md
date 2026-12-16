@@ -1,6 +1,6 @@
 ---
 name: cosmo-cloudarch
-description: Design or document the cloud architecture of a workspace for AWS, Azure, Google Cloud, OCI, Huawei Cloud, Alibaba Cloud, multi-cloud or hybrid, or extract it from infrastructure as code: a cloud diagram per provider and docs/cloud-architecture.md. Use when the user asks for a cloud design, landing zone, VPC layout, cloud migration or a cloud diagram.
+description: "Design or document the cloud architecture of a workspace for AWS, Azure, Google Cloud, OCI, Huawei Cloud, Alibaba Cloud, multi-cloud or hybrid, or extract it from infrastructure as code: a cloud diagram per provider and docs/cloud-architecture.md. Use when the user asks for a cloud design, landing zone, VPC layout, cloud migration or a cloud diagram."
 references: diagram-format, cloud-services
 ---
 

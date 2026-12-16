@@ -1,6 +1,6 @@
 ---
 name: cosmo-computer-use
-description: Operate a local desktop app window through cosmo computer (computer use): list apps and windows, read the accessibility tree and a screenshot, click, set values, type, press keys, scroll, wait. Use only when a GUI must be driven and no CLI, file or API path can do the task, and only in a session the user allowed computer use for.
+description: "Operate a local desktop app window through cosmo computer (computer use): list apps and windows, read the accessibility tree and a screenshot, click, set values, type, press keys, scroll, wait. Use only when a GUI must be driven and no CLI, file or API path can do the task, and only in a session the user allowed computer use for."
 ---
 
 # cosmo-computer-use

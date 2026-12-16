@@ -1,6 +1,6 @@
 ---
 name: cosmo-emulator
-description: Drive an Android emulator or device (adb) or an iOS Simulator through cosmo emulator: list, attach to the worktree, screenshot, tap and swipe at normalized coordinates, gestures, typing, hardware keys, rotation, shutting down. Use when testing a mobile app on an emulator.
+description: "Drive an Android emulator or device (adb) or an iOS Simulator through cosmo emulator: list, attach to the worktree, screenshot, tap and swipe at normalized coordinates, gestures, typing, hardware keys, rotation, shutting down. Use when testing a mobile app on an emulator."
 ---
 
 # cosmo-emulator

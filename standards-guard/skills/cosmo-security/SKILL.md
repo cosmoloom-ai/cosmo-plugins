@@ -1,6 +1,6 @@
 ---
 name: cosmo-security
-description: Security analysis of a workspace: dependency audit with the tools that exist, CVE prioritisation, container and secret checks, a STRIDE threat model over the architecture, OWASP mapping, docs/security.md and fix tasks. Use when the user asks for a security review, vulnerability or CVE scan, dependency audit, threat model or supply-chain risk.
+description: "Security analysis of a workspace: dependency audit with the tools that exist, CVE prioritisation, container and secret checks, a STRIDE threat model over the architecture, OWASP mapping, docs/security.md and fix tasks. Use when the user asks for a security review, vulnerability or CVE scan, dependency audit, threat model or supply-chain risk."
 references: diagram-format, workspace
 ---
 
